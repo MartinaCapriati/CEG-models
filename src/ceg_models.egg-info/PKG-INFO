@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: ceg-models
+Version: 0.1.0
+Summary: CEG-models
+Author: Martina Capriati
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: polars
+Requires-Dist: torch
+Requires-Dist: matplotlib
+Requires-Dist: seaborn

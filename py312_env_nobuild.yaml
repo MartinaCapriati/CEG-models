@@ -1,0 +1,48 @@
+name: py312_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+
+  # Core scientific stack
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - statsmodels
+  - sympy
+
+  # Jupyter
+  - ipython
+  - ipykernel
+  - jupyter_client
+
+  # Bioinformatics (Apple-Silicon safe)
+  - biopython
+  - bedtools
+  - bcftools
+  - htslib
+  - tabix
+  - pyfaidx
+  - pyvcf3
+
+  # Motif / sequence analysis
+  - meme
+  - clustalw
+  - logomaker
+  - pyjaspar
+
+  # Utilities
+  - tqdm
+  - requests
+  - pyyaml
+  - networkx
+  - pillow
+  - wget
+
+  # Build tools (safe)
+  - pip
+  - setuptools
+

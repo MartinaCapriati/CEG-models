@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ceg-models"               # install name 
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "CEG-models"
+readme = "README.md"
+authors = [{ name = "Martina Capriati" }]
+dependencies = [
+  "numpy", "pandas", "polars", "torch", "matplotlib", "seaborn"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ceg_models*"]         # include subpackages
